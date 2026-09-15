@@ -18,7 +18,7 @@ fat: 40
 - 2 jušne žlice soli
 - crvena paprika, češnjak u prahu, grill mix
 
-Tips: ako je pile iz frižera, otapati puna 24h.
+Tips: ako je pile iz frizera, otapati 48h.
 
 ## Priprema
 
@@ -30,8 +30,8 @@ Tips: ako je pile iz frižera, otapati puna 24h.
 - prebaciti mrkve i krumpir u pleh
 - pile dobro posušiti ubrusom
 - izbockati donji dio nožem da iscuri višak masnoće
-- dobro premazati mixom začina — dosta soli
-- položiti pile na povrće
+- dobro premazati mixom začina — oko 1% soli na tezinu
+- položiti pile na povrće ili na resetku iznad povrca
 - staviti u pećnicu na 200°C na 1.5h (1h za svakih 1kg)
-    - ako je pile veliko ili stoji previsoko na povrću spustiti na nižu rešetku
+    - ako je pile veliko ili stoji previsoko spustiti na nižu rešetku
 - provjeriti 15 min. prije vađenja
