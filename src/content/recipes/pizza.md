@@ -1,6 +1,6 @@
 ---
 title: 'Pizza'
-tags: [pizza, meso]
+tags: [pizza, tikvica, sunka, sir]
 servings: 6
 calories: 630
 protein: 28
@@ -14,22 +14,22 @@ image: './images/pizza.jpg'
 
 ### Tijesto
 
-- 370–380g brašna (TIP00)
+- 380-390g brašna (TIP00)
 - 25g šećera
 - 15g soli
-- 2 vrećice (14g) instant kvasca
-- 3 žlice ulja
-- 230ml mlake vode
+- 1 vrećice (14g) instant kvasca
+- 2-3 žlice ulja
+- 230-240ml mlake vode
 
 ### Nadjev
 
-- Mutti pizza pelati 2/3 limenke
+- Mutti pizza pelati - ~1/2 limenke
 - sir 250–300g (gauda)
 - 1 tikvica
 - Pik šunka ~100–120g
 - Belje slanina ~100g
 - origano
-- bosiljak pasta
+- bosiljak (pasta ili svjezi)
 
 ## Priprema
 
