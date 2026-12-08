@@ -12,7 +12,7 @@ fat: 10
 ## Sastojci
 
 - 250g ricotte ili Milbone
-- 1–2 žumanjka
+- 1 žumanjak
 - 120g + 20g oštrog brašna (ostat će nakon miješenja)
 - sol
 
